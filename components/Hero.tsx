@@ -35,7 +35,7 @@ export const Hero = () => {
           transition={{ duration: 0.5, delay: 0.2 }}
           className="flex flex-wrap gap-6 mt-4"
         >
-          <a href="#contact" className="neo-btn">
+          <a href="https://drive.usercontent.google.com/download?id=1zdYyTK4HstwYpJt6fNYJNFNy63X4Gn5t&export=download&authuser=0&confirm=t&uuid=569dc60c-6711-4a2f-9bac-39a4270b2956&at=ABswASbvrom2JTTjSsWyIMaI_aYY:1784091928599" className="neo-btn">
             <Download className="w-6 h-6" strokeWidth={2.5} />
             {t.nav.resume}
           </a>
@@ -54,7 +54,7 @@ export const Hero = () => {
           <a href="https://github.com/akmlnajib" target="_blank" rel="noopener noreferrer" className="p-3 bg-white neo-card hover:bg-neo-pink">
             <Github className="w-8 h-8" strokeWidth={2.5} />
           </a>
-          <a href="https://linkedin.com/in/akmlnajib" target="_blank" rel="noopener noreferrer" className="p-3 bg-white neo-card hover:bg-neo-blue">
+          <a href="https://www.linkedin.com/in/akmalnajib/" target="_blank" rel="noopener noreferrer" className="p-3 bg-white neo-card hover:bg-neo-blue">
             <Linkedin className="w-8 h-8" strokeWidth={2.5} />
           </a>
           <a href="mailto:akmlnajib13@gmail.com" className="p-3 bg-white neo-card hover:bg-neo-green">

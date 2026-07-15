@@ -67,7 +67,7 @@ export const Navbar = () => {
             ID
           </button>
         </div>
-        <a href="#contact" className="neo-btn !py-1.5 !px-3 md:!py-2 md:!px-4 text-xs md:text-sm hidden sm:flex">
+        <a href="https://drive.usercontent.google.com/download?id=1zdYyTK4HstwYpJt6fNYJNFNy63X4Gn5t&export=download&authuser=0&confirm=t&uuid=569dc60c-6711-4a2f-9bac-39a4270b2956&at=ABswASbvrom2JTTjSsWyIMaI_aYY:1784091928599" className="neo-btn !py-1.5 !px-3 md:!py-2 md:!px-4 text-xs md:text-sm hidden sm:flex">
           {t.nav.resume}
         </a>
       </div>

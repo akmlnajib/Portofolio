@@ -3,7 +3,9 @@
 import React from 'react';
 import { useLanguage } from './LanguageProvider';
 import { Github, ExternalLink } from 'lucide-react';
-import metabaseImg from '@/assets/nyc/metabase.png';
+import projectDefaultImg from '@/assets/nyc/metabase.png';
+import airflowDagsImg from '@/assets/nyc/airflow-dags.png';
+import tableauImg from '@/assets/tableau/seoul-bike-rentals.png';
 import Image from 'next/image';
 
 import Link from 'next/link';
@@ -21,7 +23,16 @@ export const Projects = () => {
         {t.projects.items.map((project, index) => (
           <div key={index} className={`neo-card overflow-hidden flex flex-col ${project.color}`}>
             <div className="h-48 md:h-56 bg-neo-black relative overflow-hidden border-b-4 border-neo-black">
-              <Image src={metabaseImg} alt="Metabase Dashboard" className="w-full h-auto border-4 border-neo-black rounded-lg" />
+              <Image
+                src={project.image === '/assets/nyc/airflow-dags.png' 
+                  ? airflowDagsImg 
+                  : project.image === '/assets/tableau/seoul-bike-rentals.png'
+                  ? tableauImg
+                  : projectDefaultImg}
+                alt={`${project.title} image`}
+                fill
+                className="object-cover"
+              />
               <div className="absolute inset-0 opacity-80 mix-blend-luminosity hover:mix-blend-normal transition-all duration-500 bg-cover bg-center"></div>
             </div>
             
@@ -39,22 +50,34 @@ export const Projects = () => {
                 ))}
               </div>
 
-              <div className="flex gap-4 mt-auto">
-                <a href={project.link} className="neo-btn flex-1 bg-white hover:bg-neo-yellow text-neo-black py-2 px-4 text-sm">
-                  <Github className="w-4 h-4" strokeWidth={2.5} />
-                  Code
-                </a>
+              <div className="flex gap-4 mt-auto">              
                 {project.detailLink ? (
-                  <Link href={project.detailLink} className="neo-btn flex-1 bg-neo-black hover:bg-neo-blue text-white py-2 px-4 text-sm">
-                    <ExternalLink className="w-4 h-4" strokeWidth={2.5} />
-                    Detail
-                  </Link>
-                ) : (
-                  <a href={project.link} className="neo-btn flex-1 bg-neo-black hover:bg-neo-blue text-white py-2 px-4 text-sm">
-                    <ExternalLink className="w-4 h-4" strokeWidth={2.5} />
-                    Demo
-                  </a>
-                )}
+                    <>
+                      <a
+                        href={project.link}
+                        className="neo-btn flex-1 bg-white hover:bg-neo-yellow text-neo-black py-2 px-4 text-sm"
+                      >
+                        <Github className="w-4 h-4" strokeWidth={2.5} />
+                        Code
+                      </a>
+
+                      <Link
+                        href={project.detailLink}
+                        className="neo-btn flex-1 bg-neo-black hover:bg-neo-blue text-white py-2 px-4 text-sm"
+                      >
+                        <ExternalLink className="w-4 h-4" strokeWidth={2.5} />
+                        Detail
+                      </Link>
+                    </>
+                  ) : (
+                    <a
+                      href={project.link}
+                      className="neo-btn flex-1 bg-neo-black hover:bg-neo-blue text-white py-2 px-4 text-sm"
+                    >
+                      <ExternalLink className="w-4 h-4" strokeWidth={2.5} />
+                      Demo
+                    </a>
+                  )}
               </div>
             </div>
           </div>

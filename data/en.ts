@@ -142,15 +142,19 @@ export const en = {
         description: "Built an end-to-end data pipeline processing NYC taxi data. Extracted from public API, transformed using Pandas/dbt, and loaded into PostgreSQL using Docker and Apache Airflow.",
         tech: ["Python", "Airflow", "Docker", "PostgreSQL", "dbt"],
         color: "bg-neo-white",
-        link: "#",
+        image: "/assets/nyc/airflow-dags.png",
+        link: "https://github.com/akmlnajib/End-to-End-NYC-Taxi-Data-Engineering-Pipeline",
         detailLink: "/projects/nyc"
       },
       {
-        title: "IT Helpdesk Ticketing System",
-        description: "Developed a web-based ticketing system for internal IT troubleshooting requests. Includes ticket creation, tracking, status updates, and management modules.",
-        tech: ["PHP", "JavaScript", "MySQL", "Tailwind CSS"],
+        title: "Seoul Average Bike Rentals per Hour on Weekdays in 2018",
+        description:
+          "Created an interactive Tableau dashboard to analyze average hourly bike rentals on weekdays in Seoul during 2018. The visualization highlights rental patterns throughout the day to identify peak usage periods and support data-driven insights.",
+        tech: ["Tableau", "Data Visualization", "Data Analysis"],
         color: "bg-neo-yellow",
-        link: "#"
+        image: "/assets/tableau/seoul-bike-rentals.png", // sesuaikan dengan lokasi gambar Anda
+        link: "https://public.tableau.com/app/profile/akmal.najib/viz/Coursera-SeoulAverageBikeRentalsperHouronWeekdaysin2018_17358436382800/Sheet1",
+        detailLink: ""
       }
     ]
   },

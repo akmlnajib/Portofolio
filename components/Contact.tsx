@@ -20,11 +20,11 @@ export const Contact = () => {
         </p>
 
         <div className="flex flex-col sm:flex-row justify-center gap-5 mb-12">
-          <a href={`mailto:${t.contact.email}`} className="neo-btn bg-white hover:bg-neo-pink text-lg !py-3">
+          <a href={`mailto:${t.contact.email}`} className="neo-btn bg-neo-pink text-lg !py-3">
             <Mail className="w-5 h-5" strokeWidth={2.5} />
             Email Me
           </a>
-          <a href="#" className="neo-btn bg-neo-black hover:bg-neo-blue text-white text-lg !py-3">
+          <a href="https://drive.usercontent.google.com/download?id=1zdYyTK4HstwYpJt6fNYJNFNy63X4Gn5t&export=download&authuser=0&confirm=t&uuid=569dc60c-6711-4a2f-9bac-39a4270b2956&at=ABswASbvrom2JTTjSsWyIMaI_aYY:1784091928599" className="neo-btn bg-neo-black hover:bg-neo-blue text-white text-lg !py-3">
             <Download className="w-5 h-5" strokeWidth={2.5} />
             {t.nav.resume}
           </a>
