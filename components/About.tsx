@@ -4,7 +4,7 @@ import React from 'react';
 import { useLanguage } from './LanguageProvider';
 import { MapPin, Briefcase } from 'lucide-react';
 import Image from 'next/image';
-
+import foto from '@/assets/foto.jpg';
 export const About = () => {
   const { t } = useLanguage();
 
@@ -18,7 +18,9 @@ export const About = () => {
         {/* Image Frame */}
         <div className="w-full lg:w-5/12">
           <div className="relative w-full aspect-square neo-card bg-neo-yellow overflow-hidden p-4">
-            <div className="absolute inset-0 bg-[url('https://picsum.photos/seed/akmal/800/800')] bg-cover bg-center border-4 border-neo-black rounded-[10px] m-4 grayscale hover:grayscale-0 transition-all duration-500"></div>
+            <div className="absolute inset-0 border-4 border-neo-black rounded-[10px] m-4 overflow-hidden">
+              <Image src={foto} alt="Foto Akmal Najib" fill className="object-cover transition-all duration-500 hover:scale-105" />
+            </div>
           </div>
         </div>
 
